@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/incoming/
+data/processed/
+data/*
+!data/master/
+data/master/*
+!data/master/.gitkeep

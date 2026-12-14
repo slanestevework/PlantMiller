@@ -1,0 +1,65 @@
+{
+  "water_treatment_plant": {
+    "master_workbook": "data/master/WTP Spreadsheet MASTER.xlsx",
+    "sheets": [
+      { "sheet_name": "WP 12 P1", "header_rows": [1, 2, 3, 4, 5], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_WP12_P1" },
+      { "sheet_name": "WP 12 P2", "header_rows": [1, 2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_WP12_P2" },
+      { "sheet_name": "WP 34 P1", "header_rows": [1, 2, 3, 4, 5], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_WP34_P1" },
+      { "sheet_name": "WP 34 P2", "header_rows": [1, 2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_WP34_P2" },
+      { "sheet_name": "1&2 WTP-RO1", "header_rows": [2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_RO12_1" },
+      { "sheet_name": "1&2 WTP- RO2", "header_rows": [2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_RO12_2" },
+      { "sheet_name": "3&4 WTP- RO1", "header_rows": [2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_RO34_1" },
+      { "sheet_name": "3&4 WTP- RO2", "header_rows": [2, 3, 4], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_RO34_2" }
+    ]
+  },
+  "condenser_tower": {
+    "master_workbook": "data/master/Cooling Towers Master Updated 5.2026.xlsx",
+    "sheets": [
+      { "sheet_name": "Raw Water", "header_rows": [1, 2, 3], "date_field": "Date", "model_id_env": "DOC_INTEL_MODEL_RAW_WATER" },
+      {
+        "sheet_name": "CTST12",
+        "header_rows": [1, 2, 3, 4],
+        "date_field": "Date",
+        "model_id_env": "DOC_INTEL_MODEL_CTST",
+        "remarks": { "label_row": 36, "start_row": 37, "column": "A" },
+        "column_overrides": {
+          "Date": "A",
+          "CT_pH": "B", "CT_CalciumHardness": "C", "CT_Alkalinity": "D", "CT_Cond": "E", "CT_Silica": "F",
+          "CT_ChlorineBasin": "G", "CT_BleachInj": "H", "CT_Blowdown": "I", "CT_Turbidity": "J",
+          "CT_CyclesCaHard": "K", "CT_CyclesCond": "L", "CT_CyclesSil": "M",
+          "CT_ATP_Total": "N", "CT_ATP_Free": "O", "CT_ATP_Mic": "P", "CT_LSI": "Q",
+          "BleachTank_A": "R", "BleachTank_B": "S",
+          "CT1300_Level": "T", "CT1300_Fill": "U", "AcidFill": "V", "AcidBulkTank": "W",
+          "CT_Gen8004": "X", "CT_Fom2290": "Y",
+          "ST_pH": "Z", "ST_CalciumHardness": "AA", "ST_Alkalinity": "AB", "ST_Cond": "AC", "ST_Silica": "AD", "ST_Turbidity": "AE",
+          "ST_CyclesCaHard": "AF", "ST_CyclesCond": "AG", "ST_CyclesSilica": "AH",
+          "ST_ATP_Total": "AI", "ST_ATP_Free": "AJ", "ST_ATP_Mic": "AK", "ST_LSI": "AL",
+          "ECP": "AM", "MS6206": "AN", "ST_Gen8004": "AO", "FreeCl": "AP", "BleachLevel": "AQ", "Initials": "AR"
+        }
+      },
+      {
+        "sheet_name": "CTST34",
+        "header_rows": [1, 2, 3, 4],
+        "date_field": "Date",
+        "model_id_env": "DOC_INTEL_MODEL_CTST",
+        "remarks": { "label_row": 36, "start_row": 37, "column": "A" },
+        "column_overrides": {
+          "Date": "A",
+          "CT_pH": "B", "CT_CalciumHardness": "C", "CT_Alkalinity": "D", "CT_Cond": "E", "CT_Silica": "F",
+          "CT_ChlorineBasin": "G", "CT_BleachInj": "H", "CT_Blowdown": "I", "CT_Turbidity": "J",
+          "CT_CyclesCaHard": "K", "CT_CyclesCond": "L", "CT_CyclesSil": "M",
+          "CT_ATP_Total": "N", "CT_ATP_Free": "O", "CT_ATP_Mic": "P", "CT_LSI": "Q",
+          "BleachTank_A": "R", "BleachTank_B": "S",
+          "CT1300_Level": "T", "CT1300_Fill": "U", "AcidFill": "V", "AcidBulkTank": "W",
+          "CT_Gen8004": "X", "CT_Fom2290": "Y",
+          "ST_pH": "Z", "ST_CalciumHardness": "AA", "ST_Alkalinity": "AB", "ST_Cond": "AC", "ST_Silica": "AD", "ST_Turbidity": "AE",
+          "ST_CyclesCaHard": "AF", "ST_CyclesCond": "AG", "ST_CyclesSilica": "AH",
+          "ST_ATP_Total": "AI", "ST_ATP_Free": "AJ", "ST_ATP_Mic": "AK", "ST_LSI": "AL",
+          "ECP": "AM", "MS6206": "AN", "ST_Gen8004": "AO", "FreeCl": "AP", "BleachLevel": "AQ", "Initials": "AR"
+        }
+      }
+    ]
+  }
+}
+
+
